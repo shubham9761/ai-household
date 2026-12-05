@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+.env
+*.db
+token.txt
+uploads/
+app/firebase/firebase_key.json
